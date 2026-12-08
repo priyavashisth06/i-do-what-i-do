@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/1882-process-tasks-using-servers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/2256-minimum-average-difference) |
 | [2747-count-zero-request-servers](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/2747-count-zero-request-servers) |
 | [3364-minimum-positive-sum-subarray](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/3364-minimum-positive-sum-subarray) |
 ## Enumeration
 |  |
