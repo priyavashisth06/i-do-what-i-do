@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/1844-replace-all-digits-with-characters) |
 | [2409-count-days-spent-together](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/priyavashisth06/i-do-what-i-do/tree/master/3863-minimum-operations-to-sort-a-string) |
